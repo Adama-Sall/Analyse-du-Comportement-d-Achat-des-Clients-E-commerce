@@ -102,3 +102,12 @@ Ce dépôt contient une **analyse exploratoire des données (EDA)** complète et
 │   └── clients_atypiques.png
 ├── requirements.txt
 └── README.md
+
+## requirements.txt
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+plotly  # pour visualisations interactives
+scikit-learn  # pour tests statistiques
